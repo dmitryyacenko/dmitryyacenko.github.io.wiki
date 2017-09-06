@@ -7,3 +7,5 @@
 6. Тестирование 
 7. Релиз 
 8. Поддержка
+
+[Issue](https://github.com/dmitryyacenko/vmm/issues/2)
