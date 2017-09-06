@@ -15,3 +15,5 @@
 | Поле 1 | Поле 2 | Поле 3 |
 | Поле 1 | Поле 2 | Поле 3 |
 | Поле 1 | Поле 2 | Поле 3 |
+
+![Octocat](http://lurkmore.so/images/thumb/e/e0/Octocat_github.png/180px-Octocat_github.png)
